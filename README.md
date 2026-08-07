@@ -31,5 +31,5 @@
 ## 🎓 Certifications:
 - AWS Cloud Practitioner (03/2023)  
 - AWS Solutions Architect Associate (11/2023)  
-
+- AWS DevOps Professional  (10/2025)  
 ---
