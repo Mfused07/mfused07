@@ -1,35 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working as a DevOps Engineer at Eon Health  
-👯 I’m open to collaborating on cloud & DevOps open-source projects  
-🌱 I’m deepening my expertise in Kubernetes, IaC, and observability  
-💬 Ask me about AWS, Terraform, Docker, Kubernetes, CI/CD pipelines  
+### Hi, I'm Mubashir 👋
 
----
+**Site Reliability / DevOps Engineer.** I run production AWS for a healthcare SaaS platform (60+ client environments, HIPAA and SOC 2): Terraform, ECS, PostgreSQL on RDS, CI/CD and observability, plus automation that cuts manual work.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mfused07) 
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@mubashir1998) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%2312100E.svg?logo=vercel&logoColor=white)](https://mfused07.github.io/)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-mfused07.github.io-0a0a0c?style=flat-square)](https://mfused07.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mfused07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mfused07/)
+[![Medium](https://img.shields.io/badge/Medium-@mubashir1998-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mubashir1998)
+[![AWS DevOps Pro](https://img.shields.io/badge/AWS_Certified-DevOps_Engineer_Professional-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/2d5688e1-7d15-4875-85cd-b52bcc95b583)
 
+#### What I work on
+- **Infrastructure as code:** shared Terraform module library, version pinning and lockfile standards, importing live resources with zero downtime.
+- **Platform:** standard ECS / Fargate hosting, tag-based CodePipeline releases, a live multi-site network moved onto Transit Gateway in Terraform.
+- **Reliability:** PostgreSQL tuning with Performance Insights, Multi-AZ and read replicas, automated scrubbed restores.
+- **Observability:** Prometheus and Grafana, CloudWatch, PagerDuty with owner routing, Fluent Bit to OpenSearch.
+- **Automation and AI:** a Slack ChatOps platform and Amazon Bedrock agents for alert triage and cost anomalies.
 
+#### Open source
+- [hashicorp/terraform-provider-aws#52035](https://github.com/hashicorp/terraform-provider-aws/pull/52035): document required fields for the Bedrock AgentCore gateway JWT authorizer
+- [terraform-aws-modules/terraform-aws-elasticache#84](https://github.com/terraform-aws-modules/terraform-aws-elasticache/pull/84): write-only auth token, so the secret stays out of state
+- [terraform-aws-modules/terraform-aws-alb#445](https://github.com/terraform-aws-modules/terraform-aws-alb/pull/445): post-quantum TLS policies for listeners
 
----
+#### Built solo
+- [**AccessPeek**](https://www.accesspeek.com/): European Accessibility Act compliance scanner for online stores (Next.js, TypeScript, Supabase).
 
-## 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+#### Writing
+- [Private ECS Fargate service-to-service communication with Service Connect](https://medium.com/@mubashir1998/connecting-ecs-fargate-services-privately-using-aws-service-connect-d0625dbeb134)
+- [Deploying a Node.js app on Kubernetes locally with Minikube](https://medium.com/@mubashir1998/deploying-a-node-js-application-on-kubernetes-locally-with-minikube-51590108ed9b)
 
----
-
-## 🎓 Certifications:
-- AWS Cloud Practitioner (03/2023)  
-- AWS Solutions Architect Associate (11/2023)  
-- AWS DevOps Professional  (10/2025)  
----
+#### Toolbox
+AWS · Terraform · ECS / Fargate · PostgreSQL · Redis · Python · Go · Bash · GitHub Actions · CodePipeline · Prometheus · Grafana · OpenSearch · Docker
