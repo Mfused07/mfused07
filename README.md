@@ -22,6 +22,7 @@
 - [terraform-aws-modules/terraform-aws-alb#445](https://github.com/terraform-aws-modules/terraform-aws-alb/pull/445): post-quantum TLS policies for listeners
 
 #### Built solo
+- [**tf-iam-diff**](https://github.com/Mfused07/tf-iam-diff): shows what IAM permissions a Terraform PR actually grants. Semantic before/after policy diff from the plan, wildcard expansion against the full AWS action catalog, privilege-escalation and cross-account trust checks, sticky PR comment and SARIF.
 - [**tf-pin-check**](https://github.com/Mfused07/tf-pin-check): Go CLI and GitHub Action that fails a PR when Terraform versions, providers or modules aren't pinned. SARIF output for code scanning, pre-commit hook, release binaries with provenance.
 - [**AccessPeek**](https://www.accesspeek.com/): European Accessibility Act compliance scanner for online stores (Next.js, TypeScript, Supabase).
 
