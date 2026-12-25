@@ -15,11 +15,14 @@
 - **Automation and AI:** a Slack ChatOps platform and Amazon Bedrock agents for alert triage and cost anomalies.
 
 #### Open source
+- [hashicorp/terraform-provider-aws#52041](https://github.com/hashicorp/terraform-provider-aws/pull/52041): `ip_address_type` for dual-stack Grafana workspaces, acceptance tested
+- [kubernetes-sigs/external-dns#7097](https://github.com/kubernetes-sigs/external-dns/pull/7097): Route 53 weighted / failover / geo routing for the pod source
 - [hashicorp/terraform-provider-aws#52035](https://github.com/hashicorp/terraform-provider-aws/pull/52035): document required fields for the Bedrock AgentCore gateway JWT authorizer
 - [terraform-aws-modules/terraform-aws-elasticache#84](https://github.com/terraform-aws-modules/terraform-aws-elasticache/pull/84): write-only auth token, so the secret stays out of state
 - [terraform-aws-modules/terraform-aws-alb#445](https://github.com/terraform-aws-modules/terraform-aws-alb/pull/445): post-quantum TLS policies for listeners
 
 #### Built solo
+- [**tf-pin-check**](https://github.com/Mfused07/tf-pin-check): Go CLI and GitHub Action that fails a PR when Terraform versions, providers or modules aren't pinned. SARIF output for code scanning, pre-commit hook, release binaries with provenance.
 - [**AccessPeek**](https://www.accesspeek.com/): European Accessibility Act compliance scanner for online stores (Next.js, TypeScript, Supabase).
 
 #### Writing
