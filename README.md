@@ -27,6 +27,7 @@
 - [**AccessPeek**](https://www.accesspeek.com/): European Accessibility Act compliance scanner for online stores (Next.js, TypeScript, Supabase).
 
 #### Writing
+- [What can this Terraform PR do after merge? Building an IAM permission diff](https://medium.com/@mubashir1998/b927f6f71a98)
 - [Private ECS Fargate service-to-service communication with Service Connect](https://medium.com/@mubashir1998/connecting-ecs-fargate-services-privately-using-aws-service-connect-d0625dbeb134)
 - [Deploying a Node.js app on Kubernetes locally with Minikube](https://medium.com/@mubashir1998/deploying-a-node-js-application-on-kubernetes-locally-with-minikube-51590108ed9b)
 
