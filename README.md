@@ -19,7 +19,6 @@
 - [kubernetes-sigs/external-dns#7097](https://github.com/kubernetes-sigs/external-dns/pull/7097): Route 53 weighted / failover / geo routing for the pod source
 - [hashicorp/terraform-provider-aws#52035](https://github.com/hashicorp/terraform-provider-aws/pull/52035): document required fields for the Bedrock AgentCore gateway JWT authorizer
 - [terraform-aws-modules/terraform-aws-elasticache#84](https://github.com/terraform-aws-modules/terraform-aws-elasticache/pull/84): write-only auth token, so the secret stays out of state
-- [terraform-aws-modules/terraform-aws-alb#445](https://github.com/terraform-aws-modules/terraform-aws-alb/pull/445): post-quantum TLS policies for listeners
 
 #### Built solo
 - [**tf-iam-diff**](https://github.com/Mfused07/tf-iam-diff): shows what IAM permissions a Terraform PR actually grants. Semantic before/after policy diff from the plan, wildcard expansion against the full AWS action catalog, privilege-escalation and cross-account trust checks, sticky PR comment and SARIF.
